@@ -1,0 +1,69 @@
+body{
+    background-color: rgb(57, 3, 79);
+}
+.outerdiv{
+    border: solid whitesmoke 2px;
+    width: auto;
+    height: auto;
+    background-color: rgb(79, 3, 80);
+    position: relative;
+}
+.outerdiv1{
+    orientation: landscape;
+    margin: 5px;
+}
+.innerdiv1{
+    border: solid black 2px;
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+    margin-left: 5px;
+}
+.innerdiv2{
+    margin-left: 65px;
+    margin-top: -53px;
+}
+.innerdiv3{
+    border: solid black 2px;
+    border-radius: 10px;
+    width: auto;
+    height:570px ;
+    margin: 5px;
+    background:violet;
+}
+.outerdiv2{
+    orientation: landscape;
+    margin: 5px;
+}
+.innerdiv4{
+    border: solid black 2px;
+    border-radius: 10px;
+    width: 49%;
+    height: 50px;
+    background-color:rgb(192, 218, 27);
+}
+.innerdiv5{
+    border: solid black 2px;
+    border-radius: 10px;
+    width: 50%;
+    height: 50px;
+    margin-left: 50%;
+    margin-top: -53px;
+    background-color:rgb(9, 233, 84);
+}
+#search1{
+    width: 100%;
+    height: 50px;
+    font-size: large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: oblique;
+    background: transparent;
+    border-radius: 15px;
+    background-color:whitesmoke;
+}
+#homecartimg{
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+    cursor: pointer;
+}
